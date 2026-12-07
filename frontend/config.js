@@ -1,2 +1,2 @@
 
-window.GEOTRUST_API_BASE = "https://geotrust-backend-q35v.onrender.com";
+window.GEOTRUST_API_BASE = "https://geotrust-backend-ayff.onrender.com";
