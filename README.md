@@ -5,8 +5,8 @@ An Offline-to-Online (O2O) marketplace that indexes existing shops
 GeoTrust is an ML-powered hyperlocal service discovery platform that helps customers find reliable nearby shops and service providers. It combines Google Places, geospatial search, machine learning, sentiment analysis, and trust-based ranking to recommend suitable local businesses.
 
 ## Live Demo
-https://geotrust-frontend.onrender.com
-https://geotrust-analytics.onrender.com  (Analytics Dashboard)
+- https://geotrust-frontend.onrender.com   (Application)
+- https://geotrust-analytics.onrender.com  (Analytics Dashboard)
 
 ## Key Features
 
